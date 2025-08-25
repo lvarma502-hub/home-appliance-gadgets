@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/home-appliance-gadgets/static/css/main.e6c13ad2.css",
+    "main.js": "/home-appliance-gadgets/static/js/main.46ed6bd6.js",
+    "index.html": "/home-appliance-gadgets/index.html",
+    "main.e6c13ad2.css.map": "/home-appliance-gadgets/static/css/main.e6c13ad2.css.map",
+    "main.46ed6bd6.js.map": "/home-appliance-gadgets/static/js/main.46ed6bd6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.46ed6bd6.js"
+  ]
+}
